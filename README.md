@@ -2,6 +2,8 @@
 
 Juego web para gestionar huertos comunitarios en Ecuador. Los jugadores se agrupan en gremios, siembran plantas en las parcelas de su huerto, siguen sus fases de crecimiento, completan actividades (riego, abono, cosecha, secado) y suman puntos para el ranking.
 
+La gestión de V2 corresponde a **QualityDevelopersGroup**. El [plan de gestión V2](docs/v2/gestion.md) reúne roles, hitos, criterios de cierre, evidencias y pendientes para el video y el informe final.
+
 ## Tecnologías
 
 | Parte | Tecnología |
@@ -45,7 +47,7 @@ GR2_Calidad_Proyecto/
 
 ## Requisitos
 
-- Node.js 20 o superior.
+- Node.js 24 para reproducir el entorno de CI.
 - pnpm (`npm install -g pnpm`).
 - Acceso a la base PostgreSQL del proyecto (cadena de conexión de Supabase).
 
@@ -128,6 +130,15 @@ cd huertos-ecuador && pnpm test
 ```
 
 Las pruebas de `backend/test/checklist.postgres.test.js` se omiten salvo que `CHECKLIST_TEST_DATABASE_URL` apunte a una base local `gr2_checklist_test`. `node scripts/run-checklist-postgres.js` crea esa base temporal en el puerto 55439, ejecuta esas pruebas y la detiene; requiere PostgreSQL 18 instalado (la ruta de los binarios se cambia con `POSTGRES_BIN`). No usa `DATABASE_URL` ni escribe en Supabase.
+
+Para ejecutar los controles del frontend, usa `pnpm test`, `pnpm lint` y `pnpm build` desde `huertos-ecuador/`. Para la documentación, instala `mkdocs-material` y ejecuta `mkdocs build` desde la raíz. El workflow `Quality CI` ejecuta esos controles en cada PR hacia `main` y usa PostgreSQL temporal para las pruebas de integración del backend.
+
+## Contribuir a V2
+
+1. Crear o tomar un Issue con responsable, milestone, etiquetas y criterios de aceptación.
+2. Crear una rama para ese Issue y usar commits con prefijos `feat:`, `fix:`, `refactor:`, `test:` o `docs:`.
+3. Abrir el PR contra `main` con `Closes #N`, resultados de verificación y documentación actualizada.
+4. Obtener una aprobación de otro integrante, CI en verde y validación de QA antes de cerrar el trabajo.
 
 ## Funcionamiento
 

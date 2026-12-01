@@ -15,7 +15,6 @@ Herramientas utilizadas para construir las pantallas, el diseño visual y la int
 - **CSS3 (CSS Modules):** Se utilizó para dar estilo a todas las pantallas, botones, tarjetas y diseño del huerto, manteniendo los estilos ordenados por cada componente sin que se mezclen entre sí.
 - **JavaScript (ES6+):** Es el lenguaje de programación principal del proyecto, empleado para programar toda la lógica de las pantallas, validaciones de formularios, cálculo de fases lunares, consulta del clima e interacción con el huerto.
 - **React:** Biblioteca principal de interfaz de usuario con la que se construyeron los componentes reutilizables del sistema (como el huerto interactivo, las parcelas, el catálogo de plantas, los modales y el panel del gremio) y el manejo de estados con hooks.
-- **Vue:** Empleado durante el proceso de desarrollo y estructuración de vistas e interfaces reactivas para apoyar la organización modular de componentes en el frontend.
 - **Vite:** Herramienta de construcción y servidor de desarrollo rápido para levantar el proyecto en local y compilar la versión final del frontend.
 - **React Router:** Se utilizó para manejar la navegación entre las distintas pantallas (inicio de sesión, registro, selección de gremio, creación de gremio, catálogo de plantas, juego y gremio) sin recargar el navegador.
 - **Leaflet y React-Leaflet:** Bibliotecas de mapas interactivos empleadas para mostrar el mapa del Ecuador y permitir a los jugadores seleccionar y ver la ubicación geográfica real de cada gremio y huerto.
@@ -66,3 +65,13 @@ Herramientas utilizadas para generar y publicar la documentación del proyecto:
 
 - **MkDocs (Material for MkDocs):** Se utilizó para construir el sitio web de documentación a partir de archivos Markdown, organizando las historias de usuario, la arquitectura, las herramientas y los casos de prueba.
 - **GitHub Actions:** Se utilizó para automatizar la compilación y publicación de la página de documentación cada vez que se suben cambios al repositorio.
+
+## 7. Gestión y aseguramiento de calidad en V2
+
+**Equipo QualityDevelopersGroup.** La gestión de V2 utiliza Issues para requisitos y defectos, Milestones para los cuatro hitos y Pull Requests para la revisión por pares. GitHub Projects organiza el trabajo en cinco estados. La configuración y su evidencia se registran en el plan de gestión V2.
+
+El workflow `ci.yml` propuesto para V2 comprueba las pruebas del backend y del frontend, ESLint, la compilación del frontend y la documentación MkDocs. El backend se prueba con un PostgreSQL temporal de GitHub Actions. Su incorporación y validación se trazan mediante un PR.
+
+El Foro con Asistente IA está previsto para el Track B de V2. La selección del proveedor, el manejo de la clave desde el backend y el contexto documental del MSP deberán documentarse al implementar esa historia.
+
+ChatGPT y Codex se usaron como apoyo para preparar la configuración de gestión, las plantillas de Issue y PR, el borrador de CI y la documentación de arranque. El equipo debe revisar los cambios y comprobar sus resultados antes de aprobarlos.

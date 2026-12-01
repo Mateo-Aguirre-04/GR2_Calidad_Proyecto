@@ -188,7 +188,7 @@ test('PostgreSQL aislado: baseline, consulta HTTP, permisos e inscripción por m
     assert.equal((await enroll('abc', '5')).status, 400)
     assert.equal((await db.query('SELECT count(*)::int AS n FROM participantes_tarea')).rows[0].n, 2)
     const noExtraConditions = async () => {}
-    const firstCompleted = await completeTask(db, '5', '42', '1', noExtraConditions)
+    const firstCompleted = await completeTask(db, '5', '42', '1', noExtraConditions, now)
     const awarded = firstCompleted.recompensas
     assert.equal(awarded.length, 2)
     assert.deepEqual(await rewardTaskParticipants(db, '1', 999), [])

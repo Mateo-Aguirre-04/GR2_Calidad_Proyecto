@@ -1,0 +1,38 @@
+name: Reporte de defecto
+description: Resultado reproducible que incumple un requisito
+title: "[BUG] "
+labels: [bug]
+body:
+  - type: input
+    id: context
+    attributes:
+      label: Requisito y versión
+      placeholder: HU/HUC, caso de prueba y commit o URL de la versión probada.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos y resultado observado
+      placeholder: Entorno, datos de prueba sin contraseñas y pasos para reproducirlo.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Resultado esperado y evidencia
+      placeholder: Criterio incumplido, captura o log sin información sensible.
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severidad
+      options: [Crítica, Alta, Media, Baja]
+    validations:
+      required: true
+  - type: textarea
+    id: regression
+    attributes:
+      label: Verificación de la corrección
+      placeholder: Completar por QA con caso ejecutado, versión, resultado y evidencia antes del cierre.
