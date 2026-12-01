@@ -21,6 +21,8 @@ Este documento organiza el trabajo de V2 y las evidencias necesarias para revisa
 
 El [tablero de Huertos.ec V2](https://github.com/users/OscarTamayoL/projects/1) contiene las siete tareas de arranque y agrupa las tarjetas por el campo `Status`. Está alojado en la cuenta OscarTamayoL. Óscar decidió mantenerlo privado y dar edición a los otros cinco integrantes. La profesora necesitará acceso autorizado o una demostración del tablero para revisar la evidencia.
 
+Los accesos Write de Emilio-Camino, 2005Kamt, amsipan, Mateo-Aguirre-04 y Yaisein se verificaron en la configuración del Project. Para mostrar el tablero en la pestaña Projects del repositorio, Mateo debe crear una copia en su cuenta y vincularla, porque GitHub exige el mismo propietario para esa asociación. Los siete Issues ya están incorporados al tablero de Óscar y pueden gestionarse mediante su enlace directo.
+
 Los cuatro hitos y las quince etiquetas previstas existen en el repositorio. Se reutilizó la etiqueta `bug`, que ya estaba creada.
 
 | Issue de arranque | Responsable |
@@ -115,6 +117,8 @@ La línea base revisada proviene del commit `d394428` de main.
 | ESLint | 4 errores y 2 advertencias existentes | Corrección asignada al Track A antes de aprobar el check |
 | MkDocs | Compilación correcta | Verificar también el check Documentation build del PR |
 
+La [ejecución de CI del commit c8ef1e4](https://github.com/Mateo-Aguirre-04/GR2_Calidad_Proyecto/actions/runs/46741765161) completó correctamente Backend tests, Frontend tests, Frontend build y Documentation build. Frontend lint y Quality gate fallaron por el defecto #42. Se corrigió una fixture de integración que usaba la fecha real de PostgreSQL en lugar del reloj simulado del caso.
+
 Los errores de ESLint afectan a ModalInvitar, ModalUnirse y SeleccionGremio. Las advertencias señalan dependencias de efectos en ModalInvitar y useClima. La evidencia de cierre debe incluir una ejecución posterior de `pnpm lint` y pruebas de invitación e ingreso al gremio.
 
 ## Organización de la entrega V2
@@ -162,3 +166,4 @@ El PDF final, el enlace al video y las mediciones de V2 quedan pendientes de las
 
 - [Protección de ramas en la API de GitHub](https://docs.github.com/en/rest/branches/branch-protection)
 - [GitHub Projects y sus campos en GraphQL](https://docs.github.com/en/graphql/reference/projects)
+- [Asociación de un Project al repositorio y restricción de propietario](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-your-project/adding-your-project-to-a-repository)
