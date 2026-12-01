@@ -19,7 +19,7 @@ Este documento organiza el trabajo de V2 y las evidencias necesarias para revisa
 
 ## Tablero Kanban
 
-El [tablero de Huertos.ec V2](https://github.com/users/OscarTamayoL/projects/1) contiene las siete tareas de arranque y agrupa las tarjetas por el campo `Status`. Está alojado en la cuenta OscarTamayoL. Al crearlo, su visibilidad inicial es privada; el acceso del equipo y la consulta por la profesora deben verificarse antes de usarlo como evidencia compartida.
+El [tablero de Huertos.ec V2](https://github.com/users/OscarTamayoL/projects/1) contiene las siete tareas de arranque y agrupa las tarjetas por el campo `Status`. Está alojado en la cuenta OscarTamayoL. Óscar decidió mantenerlo privado y dar edición a los otros cinco integrantes. La profesora necesitará acceso autorizado o una demostración del tablero para revisar la evidencia.
 
 Los cuatro hitos y las quince etiquetas previstas existen en el repositorio. Se reutilizó la etiqueta `bug`, que ya estaba creada.
 
@@ -100,6 +100,8 @@ Un administrador debe configurar la regla de `main` en Settings → Branches o R
 - Impedir force push y eliminación de `main`.
 
 El botón de fusión debe utilizarse después de la validación de QA. La aprobación de código y CI representan verificaciones distintas de la aceptación funcional.
+
+La configuración y los documentos se revisan en el [PR #43](https://github.com/Mateo-Aguirre-04/GR2_Calidad_Proyecto/pull/43), abierto en borrador desde `oscar/gestion-calidad-v2`.
 
 ## Verificación local del arranque
 
