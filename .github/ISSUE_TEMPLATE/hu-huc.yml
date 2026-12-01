@@ -1,0 +1,43 @@
+name: Historia de usuario o de calidad
+description: Requisito funcional HU o requisito de calidad HUC para V2
+title: "[HU/HUC-V2] "
+body:
+  - type: input
+    id: identifier
+    attributes:
+      label: Identificador y rol
+      placeholder: HU-016 · Jugador
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: Historia
+      placeholder: Como… quiero… para…
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterios de aceptación
+      placeholder: |
+        Dado…
+        Cuando…
+        Entonces…
+        Para HUC, indicar métrica, umbral, entorno y método de medición.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Dependencias y evidencia prevista
+      placeholder: HU relacionada, característica ISO, caso de prueba y documento que se actualizará.
+    validations:
+      required: true
+  - type: checkboxes
+    id: tracking
+    attributes:
+      label: Gestión
+      options:
+        - label: Asigné responsable, milestone y etiquetas de rol, tipo y calidad aplicables.
+        - label: Incorporé el Issue al tablero y definí su estado.
